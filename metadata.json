@@ -1,0 +1,5 @@
+{
+  "name": "المجدول الذكي - Smart Scheduler",
+  "description": "نظام إدارة الجداول المدرسية الذكي مع دعم Gemini AI لتوليد الجداول، سجل التعديلات، وإشعارات فورية للمعلمين.",
+  "requestFramePermissions": []
+}
